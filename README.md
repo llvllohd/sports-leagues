@@ -54,7 +54,7 @@ VITE_APP_API_URL=https://www.thesportsdb.com/api/v1/json/3
 ### Deployment
 
 The app is deployed on Vercel and accessible at:
-**https://sports-leagues.vercel.app**
+**https://sports-leagues-phi.vercel.app/**
 
 ---
 
